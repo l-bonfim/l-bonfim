@@ -1,5 +1,8 @@
 <h1 align="center">Hi , I'm Lucas Bonfim</h1>
 <h3 align="center">A developer from Brazil</h3>
+<h3 align="center">I began my academic journey in Control and Automation Engineering at UFPE, but I did not complete the program. Later, I took a full-stack web development course, where I developed a strong interest in the technology field. This interest led me to pursue a degree in Systems Analysis and Development at CESAR School.
+
+This README aims to provide an overview of the knowledge and experiences I have gained throughout my journey, both in engineering and in software development courses.</h3>
 
 - 🌱 I'm currently studing at **CESAR School**
 
